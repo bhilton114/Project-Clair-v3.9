@@ -4,20 +4,23 @@ Project Clair uses deterministic regression testing to check architectural contr
 
 ## Current verified snapshot
 
-As of the v3.9 F5 closure checkpoint:
+The current authoritative full-Smoke baseline is the last fully closed workstream, CLCOG-001A4:
 
 | Surface | Result |
 |---|---:|
-| Full Smoke suite | 2,617 passed |
+| Full Smoke suite | 2,635 passed |
 | Optional environment-dependent skip | 1 skipped |
 | Warnings | 64 |
 | Failures | 0 |
 | Errors | 0 |
+| CLCOG-001A4 | Closed / passed |
+| CLCOG-001A5 | Active; final live closure pending |
 | Combined F4/F5 safety contracts | 47 passed |
 | F5B safe-fetch contracts | 18 passed |
 | F5C4 DNS-pinning contracts | 5 passed |
 | Legacy search/fetch regression | 1 passed |
 
+The earlier F5 closure baseline was 2,617 passed. It remains preserved in the sanitized F5 checkpoint as historical evidence.
 ## What these results support
 
 These results support claims about:

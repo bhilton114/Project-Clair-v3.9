@@ -1,0 +1,51 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Credentials and environment configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.*
+secrets.*
+
+# Logs, databases, private state
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.wal
+*.journal
+
+# Private/reconstruction-sensitive Project Clair surfaces
+core/
+server/
+private/
+backups/
+reports/
+runtime/
+vault/
+memory_data/
+user_data/
+internal/
+proprietary/
+
+# Temporary media / export material
+*.tmp
+*.bak
+*.orig

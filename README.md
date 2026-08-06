@@ -17,13 +17,20 @@ Clair v3.9 is an independent research prototype focused on separating useful cog
 **Public repository type:** Documentation and selected non-enabling evidence  
 **Source release:** Not included
 
-Latest verified regression snapshot:
+Latest fully verified regression snapshot:
 
-- **2,617 passed**
+- **2,635 passed**
 - **1 optional environment-dependent skip**
 - **64 warnings**
 - **0 failures**
 - **0 errors**
+
+Current workstream status:
+
+- **CLCOG-001A4:** Closed / passed
+- **CLCOG-001A5:** Active; final live procedural closure remains pending
+
+The earlier F5 closure baseline was **2,617 passed**. The sanitized F5 checkpoint is retained as historical evidence rather than presented as the current overall baseline.
 
 A combined F4/F5 safety regression also completed with **47 passing contracts**.
 
