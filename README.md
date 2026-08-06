@@ -1,0 +1,144 @@
+# Project Clair v3.9
+
+**Public research and technical documentation for a local-first governed cognitive architecture.**
+
+Project Clair explores a simple but demanding architectural thesis:
+
+> **Generative capability is not authority.**
+
+A model or tool may propose language, interpretations, evidence, plans, or actions. Those proposals do not automatically become trusted memory, verified truth, privileged execution, or authoritative system state.
+
+Clair v3.9 is an independent research prototype focused on separating useful cognitive capability from the mechanisms that control identity, memory, verification, authorization, persistence, and recovery.
+
+## Current status
+
+**Version:** 3.9  
+**Stage:** Advanced research prototype  
+**Public repository type:** Documentation and selected non-enabling evidence  
+**Source release:** Not included
+
+Latest verified regression snapshot:
+
+- **2,617 passed**
+- **1 optional environment-dependent skip**
+- **64 warnings**
+- **0 failures**
+- **0 errors**
+
+A combined F4/F5 safety regression also completed with **47 passing contracts**.
+
+These results demonstrate implementation consistency and regression coverage. They are **not** presented as proof that Clair solves general AI alignment, eliminates all failure modes, or establishes consciousness, sentience, or AGI.
+
+## What Clair is exploring
+
+Clair is designed around several high-level principles:
+
+- **Local-first operation.** Core cognition, identity, governance, memory, and baseline reasoning are designed to remain functional without internet access.
+- **Model-independent authority.** Generative models are treated as optional capability providers rather than owners of identity, truth, permissions, or persistent state.
+- **Governed memory.** Information is not treated as durable learning merely because it was generated, observed, or retrieved.
+- **Explicit verification.** Evidence quality and epistemic state are represented separately from fluent language generation.
+- **Bounded tools.** Tool access is authorized and constrained independently from a model's request to use a tool.
+- **Auditable state changes.** Provenance, authorization, persistence, and recovery are treated as system concerns rather than prompt conventions.
+- **One authoritative pipeline.** Candidate generation may be flexible, but authoritative state transitions remain governed.
+
+## High-level architecture
+
+```mermaid
+flowchart LR
+    U[User / Environment] --> I[Perception & Routing]
+    I --> M[Governed Memory & Retrieval]
+    M --> R[Candidate Reasoning]
+    R --> V[Verification]
+    V --> G[Governance & Authorization]
+    G --> O[Answer / Bounded Action]
+
+    T[Optional Models & Tools] --> R
+    A[Audit / Provenance / Recovery] -. constrains .-> M
+    A -. constrains .-> G
+```
+
+This diagram is intentionally high-level. It communicates trust boundaries and research direction without disclosing proprietary implementation details.
+
+## Evidence snapshot
+
+The current public evidence surface includes selected regression totals, sanitized milestone summaries, and high-level descriptions of the classes of failure being tested.
+
+The latest network/tool-boundary hardening milestone covered:
+
+- bounded retrieval,
+- destination authorization,
+- connection-time destination pinning,
+- redirect reauthorization,
+- proxy isolation,
+- preservation of HTTPS hostname identity,
+- regression compatibility across existing retrieval behavior.
+
+See [Testing and Evidence](docs/TESTING_AND_EVIDENCE.md) and the sanitized [F5 checkpoint](checkpoints/CLPKG-001F5.md).
+
+## What this repository contains
+
+This repository is intended to contain:
+
+- public architecture documentation,
+- research framing,
+- high-level governance principles,
+- sanitized milestone/checkpoint summaries,
+- selected non-enabling test evidence,
+- limitations and open research questions,
+- sanitized UI and proof-of-concept media when available.
+
+## What this repository intentionally does not contain
+
+This repository does **not** publish:
+
+- the proprietary Clair core source code,
+- exact governance algorithms,
+- policy tables or numeric thresholds,
+- replication-enabling state-transition logic,
+- detailed recovery internals,
+- full adversarial contract implementations,
+- security-sensitive implementation details,
+- private user data, memory, logs, or credentials.
+
+That boundary is deliberate. Public evidence should demonstrate that the research exists without turning the repository into a reconstruction manual.
+
+## Research framing
+
+A recurring design distinction in Clair is:
+
+> **A system proposing X is different from the system being authorized to treat X as established state.**
+
+That separation applies to memory, truth classification, tool use, privileged actions, and persistent state.
+
+Another useful shorthand is:
+
+> **Candidate parallelism, authority seriality.**
+
+Candidate work may be generated flexibly. Durable authoritative state changes remain controlled.
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Governance Principles](docs/GOVERNANCE.md)
+- [Threat Model](docs/THREAT_MODEL.md)
+- [Testing and Evidence](docs/TESTING_AND_EVIDENCE.md)
+- [Limitations](docs/LIMITATIONS.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Public Disclosure Policy](docs/PUBLIC_DISCLOSURE_POLICY.md)
+- [Media Safety Checklist](docs/MEDIA_SAFETY_CHECKLIST.md)
+
+## Security and disclosure
+
+Please do not post exploit details, credentials, private logs, or suspected security-sensitive implementation information in a public Issue. See [SECURITY.md](SECURITY.md).
+
+## Rights
+
+No open-source license is provided for the non-public Project Clair implementation. This repository is a public-facing research/documentation surface and should not be interpreted as a release of the underlying proprietary source code.
+
+See [RIGHTS.md](RIGHTS.md) for the repository's disclosure statement.
+
+---
+
+**Project Clair v3.9**  
+Independent research prototype  
+Public documentation repository
