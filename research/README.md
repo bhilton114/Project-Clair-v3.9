@@ -1,6 +1,8 @@
 # Research Notes
 
-This directory is reserved for public research notes that are safe to disclose without revealing proprietary implementation details.
+[Cross-Authority State Continuity: Preserving Epistemic Task Authority Across Modular Cognitive Systems (PDF)](cross_authority_state_continuity_v1%20%282%29.pdf) is Blake Hilton’s August 18, 2026 manuscript. The [project research index](https://github.com/bhilton114/Clair/tree/main/research) links the later October collection.
+
+This directory holds public research notes for the V3.9 archive.
 
 Suitable material includes:
 

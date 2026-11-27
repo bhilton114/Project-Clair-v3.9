@@ -125,6 +125,12 @@ Candidate work may be generated flexibly. Durable authoritative state changes re
 
 ## Documentation
 
+This repository preserves the V3.9 research snapshot. Visit the [Project Clair hub](https://github.com/bhilton114/Clair) for the full development timeline.
+
+- [Download the non-confidential technical overview (Word)](docs/Project_Clair_Non_Confidential_Technical_Overview.docx)
+- [Research manuscripts](research/README.md)
+- [Checkpoint index](checkpoints/README.md)
+
 - [Architecture](docs/ARCHITECTURE.md)
 - [Governance Principles](docs/GOVERNANCE.md)
 - [Threat Model](docs/THREAT_MODEL.md)
@@ -133,6 +139,8 @@ Candidate work may be generated flexibly. Durable authoritative state changes re
 - [Roadmap](docs/ROADMAP.md)
 - [Public Disclosure Policy](docs/PUBLIC_DISCLOSURE_POLICY.md)
 - [Media Safety Checklist](docs/MEDIA_SAFETY_CHECKLIST.md)
+
+The [publication manifest](PUBLICATION_MANIFEST.json) records the original [V3.9 package snapshot](https://github.com/bhilton114/Project-Clair-v3.9/tree/71abc2946e78eb739d71aa9267a1133e78dc038a). Its hashes describe the files in that revision.
 
 ## Security and disclosure
 
