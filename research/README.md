@@ -14,3 +14,7 @@ Suitable material includes:
 - limitations and open questions.
 
 Full source code, internal policy mechanisms, detailed exploit reproductions, and reconstruction-enabling implementation material should not be added here.
+
+## December 2026 — V5 research update
+
+[Project Clair V5: research progress supplement](https://github.com/bhilton114/Clair/blob/7750c688b73af908fb86bd74906c103cf023c84f/research/papers/2026-12-01/README.md) records the subsequent developer-qualified engineering milestone, including bounded persistent procedural reuse without model-weight retraining, authenticated runtime execution and cold-restart retention. This is a documentation-only research update, not a release of the active source or independently replicated results. The historical findings above retain their original evidence cutoffs.
