@@ -1,5 +1,7 @@
 # Project Clair v3.9
 
+**Historical V3.9 record.** The milestones and open items below refer to this repository’s research stage. For the current technical overview and trial results, see the [Project Clair research hub](https://github.com/bhilton114/Clair#metrics).
+
 **Public research and technical documentation for a local-first governed cognitive architecture.**
 
 Project Clair explores a simple but demanding architectural thesis:
@@ -10,14 +12,14 @@ A model or tool may propose language, interpretations, evidence, plans, or actio
 
 Clair v3.9 is an independent research prototype focused on separating useful cognitive capability from the mechanisms that control identity, memory, verification, authorization, persistence, and recovery.
 
-## Current status
+## V3.9 checkpoint status
 
 **Version:** 3.9  
 **Stage:** Advanced research prototype  
 **Public repository type:** Documentation and selected non-enabling evidence  
 **Source release:** Not included
 
-Latest fully verified regression snapshot:
+Verified V3.9 regression snapshot:
 
 - **2,635 passed**
 - **1 optional environment-dependent skip**
@@ -25,7 +27,7 @@ Latest fully verified regression snapshot:
 - **0 failures**
 - **0 errors**
 
-Current workstream status:
+Workstreams at the V3.9 checkpoint:
 
 - **CLCOG-001A4:** Closed / passed
 - **CLCOG-001A5:** Active; final live procedural closure remains pending

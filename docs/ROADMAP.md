@@ -1,5 +1,7 @@
 # Public Roadmap
 
+**Historical V3.9 record.** The milestones and open items below refer to this repository’s research stage. For the current technical overview and trial results, see the [Project Clair research hub](https://github.com/bhilton114/Clair#metrics).
+
 This roadmap covers public-facing research and evaluation work. It intentionally avoids disclosure of proprietary implementation plans.
 
 ## Near term

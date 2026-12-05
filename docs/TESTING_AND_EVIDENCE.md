@@ -1,8 +1,10 @@
 # Testing and Evidence
 
+**Historical V3.9 record.** The milestones and open items below refer to this repository’s research stage. For the current technical overview and trial results, see the [Project Clair research hub](https://github.com/bhilton114/Clair#metrics).
+
 Project Clair uses deterministic regression testing to check architectural contracts and prevent previously repaired failures from silently returning.
 
-## Current verified snapshot
+## V3.9 regression snapshot
 
 The current authoritative full-Smoke baseline is the last fully closed workstream, CLCOG-001A4:
 

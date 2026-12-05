@@ -1,5 +1,7 @@
 # Limitations
 
+**Historical V3.9 record.** The milestones and open items below refer to this repository’s research stage. For the current technical overview and trial results, see the [Project Clair research hub](https://github.com/bhilton114/Clair#metrics).
+
 Project Clair v3.9 is an advanced research prototype. Public documentation should be read with the following limitations in mind.
 
 ## Regression tests are not universal proof
